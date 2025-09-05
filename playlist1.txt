@@ -1,0 +1,3 @@
+Bad;Michael Jackson;300
+History;Michael Jackson;320
+Play;Nicki Minaj;280
